@@ -1,0 +1,16 @@
+<h2>Conference poster & Promotional Material:</h2>
+#Links to Instagram and Miro board is needed here#
+
+<h2>Prototype</h2>
+#Links to the prototypes are needed here#
+* low-fidelity (Adobe XD)
+* medium-fidelity (Figma Model)
+* high-fidelity (Github)
+
+<h2>Summary</h2>
+
+
+<h2>Process</h2>
+
+
+<h2>Team Members and Roles</h2>
