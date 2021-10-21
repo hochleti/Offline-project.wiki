@@ -8,7 +8,7 @@
 * high-fidelity (Github)
 Prototype was created through React, with firebase as the database used to store user data.
 Whenever a user completes a mission, their time spent will be recorded as points, where one point is equal to a minute. The points stack up the more they go offline, and the top few users will be shown on the leaderboards as they have accumulated the most points. A mission is completed by setting a specific amount of time where a user would like to go offline, and using their phone during that time will force the user to restart the timer once again.
-
+The database within firebase stores simple data in the format of "username":"time", assuming that usernames are unique. 
 <h2>Summary</h2>
 
 
