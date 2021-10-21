@@ -1,0 +1,29 @@
+<h2>Conference poster & Promotional Material:</h2>
+* Instagram Page - https://www.instagram.com/offline.networks/
+* Conference Poster - 
+* Miro Board - https://miro.com/app/board/o9J_lqrpMvI=/ 
+
+<h2>Prototype</h2>
+#Links to the prototypes are needed here#
+* Low-fidelity Created in Adobe XD - https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off 
+* Interaction Scenario High-fidelity Prototype created as a Figma Model - https://www.figma.com/file/tNO6knkkH7HwCrxChLEZBC/Untitled?node-id=0%3A1 
+* Functional High-fidelity created in react - https://github.com/hochleti/Offline-project 
+This Prototype was created through React, with firebase as the database used to store user data.
+Whenever a user completes a mission, their time spent will be recorded as points, where one point is equal to a minute. The points stack up the more they go offline, and the top few users will be shown on the leaderboards as they have accumulated the most points. A mission is completed by setting a specific amount of time where a user would like to go offline, and using their phone during that time will force the user to restart the timer once again.
+The database within firebase stores simple data in the format of "username":"time", assuming that usernames are unique. 
+
+<h2>Summary</h2>
+Social media addiction is a growing concern as the use of social media largely contributes to a high level of smartphone use and affect sour mental health. Moreover, smartphone usage varies in social context, location and lifestyle. For example, people who are in lockdown due to the global pandemic are likely to spend more time on social media resulting in longer periods of smartphone usage and a higher screen-time.
+There are some existing applications to help people improve their well-being and maintain healthier habits in relation to the way they use their smartphones. For instance, HeadSpace is a mindfulness app that provides users with guided meditations and mindful workouts. Forest is a productivity app that helps users to not use their phones and focus on task performance.
+However, there is still a lack of smartphone-based tools to help people reduce their smartphone usage effectively. Through research and prototyping, we have identified viable design requirements and applied social and mobile concepts to come up with a potential solution to help users effectively reduce their use of smartphones.
+We have come up with “offline”, a social and mobile application that allows users to work alongside each other to combat social media addiction and the overuse of mobile phones. The intent is that users will be able to create an account, join one or more of our group based ‘competitions’, start 'missions', and compete against other users to achieve a minimised screen time.
+We have created a gamified social/mobile platform where users can connect with their friends, family, or acquaintances. The aim is to actively engage users, educating them about their potentially harmful or addictive habits, and encourage them to minimise these types of behaviours. 
+Our application Offline is comprised of 3 key elements/pages:
+# The screen timer: where users are able to start missions and set times in which they should avoid picking up their smartphone for non-useful purposes (an example of "good" use would be work related operations")
+# The leaderboard: where users can goin groups and challenge their friends/family/acquaintances in a game-like setting.
+# An educational platform: where users can read articles and speak to professionals about problems they may be facing.
+
+<h2>Process</h2>
+
+
+<h2>Team Members and Roles</h2>
