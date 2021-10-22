@@ -24,6 +24,7 @@ Our application Offline is comprised of 3 key elements/pages:
 # An educational platform: where users can read articles and speak to professionals about problems they may be facing.
 
 <h2>Process</h2>
-
+<h4>Research</h4>
+During the process of designing and creating this application we did extensive research about the topic of social media addiction, people behaviours and relationship with their devices and many other things. We conducted a few different types of research to make sure we gain a better understanding of the problem space, our users, their needs and the potential solution space.   
 
 <h2>Team Members and Roles</h2>
