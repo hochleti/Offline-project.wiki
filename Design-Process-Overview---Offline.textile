@@ -6,12 +6,12 @@
 <h2>Prototypes</h2>
 <h5>Medium Fidelity Prototype</h5>
 * Created in Adobe XD 
-* "Medium Fidelity's Prototype link ":https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off"
+"Medium Fidelity Prototype Link":https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off
 
 <h5>Interaction Scenario High-fidelity Prototype:</h5> 
 * Created as a Figma Model 
 * The prototype is flexible at the beginning, allowing you to move around the bases and explore. However the scenario begins when a user uses the Work Mode whereby they begin a ‘mission’ for 2 hours and then are distracted from an Instagram notification. They then go into safari to conduct some work and return back into the application whereby they have to indicate that the safari usage was work related. From there they stop the mission and exit back to the profile screen. 
-*  "Interaction Scenario High Fidelity's Prototype Link  ":https://www.figma.com/proto/3DeT8Iv3DUPkstIU0qM7pk/High-Fidelity-Prototype?scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A111&node-id=1%3A111 
+"Interaction Scenario High Fidelity’s Prototype Link":https://www.figma.com/proto/3DeT8Iv3DUPkstIU0qM7pk/High-Fidelity-Prototype?scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A111&node-id=1%3A111 
 
 <h5>Interaction Scenario High-fidelity Prototype Updated:</h5>
 * Created within Figma
