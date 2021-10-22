@@ -49,6 +49,10 @@ Our application Offline is comprised of 3 key elements/pages:
 
 <h2>Process</h2>
 <h4>Research</h4>
+"Raw Research":https://docs.google.com/document/u/0/d/1YdJwSwV8kUoILCOX0vcwr1LocWTSmiPYXgxm1AB3uVw/edit
+"Zotero Team Health Library":https://www.zotero.org/groups/4391016/2021_socialmobile/collections/FGIGB8UV
+"Zotero Library":https://www.zotero.org/groups/4391016/2021_socialmobile/collections/FGIGB8UV
+
 During the process of designing and creating this application we did extensive research about the topic of social media addiction, people behaviours and relationship with their devices and many other things. We conducted a few different types of research to make sure we gain a better understanding of the problem space, our users, their needs and the potential solution space.
 <h5>Secondary Research (Desk Research):</h5>
 * We analysed academic articles to gain a more comprehensive perspective on how the current market attempts to tackle the issue of smartphone and social media addiction
@@ -61,18 +65,17 @@ In a group of 5 potential users, the focus group sessions were used to brainstor
 <h5>Observation Probe:</h5>
 A study was conducted with 10 potential users, where we recorded the users screen time for a week, analysing their smartphone usage over this time. This research identified problematic behaviours within our users and location-based usage. For example, there were two users who live in Sydney (which had been in an extended lockdown) had a 12hr+ daily screen-time. The observational probe identified that the average screen time correlates more with the number of notifications than the amount of times the user picks up their phone. The probe also identified that usage was the highest on Thursday followed by Sunday. 
 
-"Observation Probe Data ":https://docs.google.com/spreadsheets/d/1fgqV4YgC7GmSHzUWrxGeE-iL8B55u9Lr/edit?usp=sharing&ouid=107974738522683615129&rtpof=true&sd=true
+"Observation Probe Data":https://docs.google.com/spreadsheets/d/1HyFJo_MI2J8Reqop_uML3VeIP11binTy/edit?usp=sharing&ouid=112211306617156746264&rtpof=true&sd=true
 
 There were some limitations that were identified during this evaluation. The technology used by the participants varied, meaning that some phones did not have all the feature required to gather the data that we were trying to collect. Another limitation was the time we had to conduct the observation. Due to this limitation we were only able to collect 1 week worth of data. As phone usage can vary massively week to week we had to take that into consideration when analysing the data.
 
 <h5>Interviews:</h5> 
 Interviews were conducted with a number of participants with an intention to obtain data on the relationship between the participants and their phones. Questions were asked about what social applications participants used the most. Also asked how they would cope with not having their smartphones around with them all the time. The interview helped back up the research done beforehand by providing us with first hand data on how mobile phone usage affects individuals.
 
-Questions for the Interview
-https://docs.google.com/document/d/1TY_fkIIVPAaVVawdn4tChGWICi62-py8P0EyYzDa-5Y/edit?usp=sharing 
+"Questions for the Interview":https://docs.google.com/document/d/1TY_fkIIVPAaVVawdn4tChGWICi62-py8P0EyYzDa-5Y/edit?usp=sharing 
 
-Participants Responses
-https://docs.google.com/document/d/1smb6DDca4oxoz0-2imVxqTV0YhAH6kkXnrRKEh80-0Y/edit?usp=sharing 
+"Participants Responses":https://docs.google.com/document/d/1smb6DDca4oxoz0-2imVxqTV0YhAH6kkXnrRKEh80-0Y/edit?usp=sharing 
+
 
 One of the major limitations around the interviews that were conducted was that the participants were all from Australia. People from around may have different ideals and problems based around smartphone usage and social applications, which we were not able to identify. 
 
@@ -110,10 +113,11 @@ During the week 8 stand up we mainly focused on talking about our problem space 
 
 <h5>Feedback:</h5>
 The main feedback and questions that arose during the stand up was how could the designers know what kind of screen time is considered ‘good’ and what is considered ‘bad’. 
-'PowerPoint Week 8 Stand Up': 
+
+"Powerpoint Week 8 StandUp":https://docs.google.com/presentation/d/13ZJvTq9dIp9lUBuDCi2uLf744pkEo4Iy/edit?usp=sharing&ouid=107974738522683615129&rtpof=true&sd=true
 
 <h4>Stand Up Week 10:</h4>
-'PowerPoint Week 10 Stand Up':
+"Powerpoint Week 10 StandUp":https://docs.google.com/presentation/d/1_OKsyEfg40b0xj5hXEuaW5IY09s3YGkW/edit?usp=sharing&ouid=107974738522683615129&rtpof=true&sd=true
 
 During the Week 10 stand up we briefly talked about the result and finding we got from our observational probe and the interviews with the participants of the probe. What we found was that social media and entertainments such as Instagram, Facebook and YouTube and Netflix were consistently seen as the apps with the amount of screen time from our participants. After this we began to talk about the prototype that we made in Adobe XD which would allow users to compete against each other in order to reduce their screen time. Then we talked about the evaluations we did for this prototype which raised some interesting concerns about the design such as getting addicted to this app which would counteract the purpose of creating this app and introducing a rewards system. We then talked about the plan moving forward when creating the high fidelity prototype. 
 
@@ -122,3 +126,6 @@ Some of the questions and feedback that we received from this stand up was how y
 
 
 <h2>Team Members</h2>
+Members: Aditya Sharma, Anna Charourova, Kevin Chau, Leticia Ho Chau
+
+Most of the work that was conducted was shared among the members. Research, Observation Probe, Interviews and analysis were all done together. The main separation point was within the last few weeks of work. Aditya worked on the figma prototype while the rest of the members worked on creating the functional prototype on React. 
