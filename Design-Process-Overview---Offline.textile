@@ -1,16 +1,40 @@
 <h2>Conference poster & Promotional Material:</h2>
-* Instagram Page - https://www.instagram.com/offline.networks/
-* Conference Poster - https://drive.google.com/file/d/1f-N0_20taZ2lwpx0ZLAID1xmxe1lPjDw/view?usp=sharing  
-* Miro Board - https://miro.com/app/board/o9J_lqrpMvI=/ 
+* Instagram Page - "Instagram Page":https://www.instagram.com/offline.networks/
+* Conference Poster - "Conference Poster":https://drive.google.com/file/d/1f-N0_20taZ2lwpx0ZLAID1xmxe1lPjDw/view?usp=sharing  
+* Miro Board - "Miro Board":https://miro.com/app/board/o9J_lqrpMvI=/ 
 
-<h2>Prototype</h2>
-#Links to the prototypes are needed here#
-* Low-fidelity Created in Adobe XD - https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off 
-* Interaction Scenario High-fidelity Prototype created as a Figma Model - https://www.figma.com/file/tNO6knkkH7HwCrxChLEZBC/Untitled?node-id=0%3A1 
-* Functional High-fidelity created in react - https://github.com/hochleti/Offline-project 
-This Prototype was created through React, with firebase as the database used to store user data.
-Whenever a user completes a mission, their time spent will be recorded as points, where one point is equal to a minute. The points stack up the more they go offline, and the top few users will be shown on the leaderboards as they have accumulated the most points. A mission is completed by setting a specific amount of time where a user would like to go offline, and using their phone during that time will force the user to restart the timer once again.
-The database within firebase stores simple data in the format of "username":"time", assuming that usernames are unique. 
+<h2>Prototypes</h2>
+<h5>Medium Fidelity Prototype</h5>
+* Created in Adobe XD 
+* "Medium Fidelity's Prototype link ":https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off
+
+<h5>Interaction Scenario High-fidelity Prototype:</h5> 
+* Created as a Figma Model 
+* The prototype is flexible at the beginning, allowing you to move around the bases and explore. However the scenario begins when a user uses the Work Mode whereby they begin a ‘mission’ for 2 hours and then are distracted from an Instagram notification. They then go into safari to conduct some work and return back into the application whereby they have to indicate that the safari usage was work related. From there they stop the mission and exit back to the profile screen. 
+*  "Interaction Scenario High Fidelity's Prototype Link  ":https://www.figma.com/proto/3DeT8Iv3DUPkstIU0qM7pk/High-Fidelity-Prototype?scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A111&node-id=1%3A111 
+
+<h5>Interaction Scenario High-fidelity Prototype Updated:</h5>
+* Created within Figma
+* Contains the additional features and changes identified from the previous prototype evaluation. 
+* Was used in the final Expo to demonstrate a typical usage scenario.
+* The prototype is functions similar to the previous iteration however with the added scenario at the end whereby the user waits for the next day and goes back into the application to see how many points they earned and then conduct a boost with their fellow leaderboard member. 
+* "Interaction Scenario High-Fidelity Prototype Updated":https://www.figma.com/proto/tNO6knkkH7HwCrxChLEZBC/High-Fidelity-Prototype---Updated?scaling=scale-down&page-id=0%3A1&starting-point-node-id=128%3A794&node-id=128%3A794  
+
+<h5>Functional High-fidelity Prototype</h5> 
+* Created in react
+* "Functional High Fidelity's Prototype Link":https://github.com/hochleti/Offline-project 
+* This Prototype was created through React, with firebase as the database used to store user data.
+* Whenever a user completes a mission, their time spent will be recorded as points, where one point is equal to a minute. The points stack up the more they go offline, and the top few users will be shown on the leaderboards as they have accumulated the most points. A mission is completed by setting a specific amount of time where a user would like to go offline, and using their phone during that time will force the user to restart the timer once again.
+* The database within firebase stores simple data in the format of "username":"time", assuming that usernames are unique.
+
+<h6>In order to deploy the application you must:</h6>
+# Download visual studio code and open the folder of offline
+# Install npm using the terminal line
+# Install firebase and expo using npm within the terminal line
+# Run “expo start” inside the terminal, which will launch a website page with a QR code
+# Download the expo go app on a mobile phone and scan the QR code with the camera
+# The application should now be showing on the phone
+
 
 <h2>Summary</h2>
 Social media addiction is a growing concern as the use of social media largely contributes to a high level of smartphone use and affect sour mental health. Moreover, smartphone usage varies in social context, location and lifestyle. For example, people who are in lockdown due to the global pandemic are likely to spend more time on social media resulting in longer periods of smartphone usage and a higher screen-time.
