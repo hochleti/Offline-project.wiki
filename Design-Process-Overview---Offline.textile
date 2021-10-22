@@ -6,7 +6,7 @@
 <h2>Prototypes</h2>
 <h5>Medium Fidelity Prototype</h5>
 * Created in Adobe XD 
-* "Medium Fidelity's Prototype link ":https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off
+* "Medium Fidelity's Prototype link ":https://xd.adobe.com/view/74e59cb6-a801-4c46-a66b-2a05990fa473-21b6/screen/807d5db8-a60f-48fb-a7fd-569eb0c256a4?fullscreen&hints=off"
 
 <h5>Interaction Scenario High-fidelity Prototype:</h5> 
 * Created as a Figma Model 
@@ -49,6 +49,76 @@ Our application Offline is comprised of 3 key elements/pages:
 
 <h2>Process</h2>
 <h4>Research</h4>
-During the process of designing and creating this application we did extensive research about the topic of social media addiction, people behaviours and relationship with their devices and many other things. We conducted a few different types of research to make sure we gain a better understanding of the problem space, our users, their needs and the potential solution space.   
+During the process of designing and creating this application we did extensive research about the topic of social media addiction, people behaviours and relationship with their devices and many other things. We conducted a few different types of research to make sure we gain a better understanding of the problem space, our users, their needs and the potential solution space.
+<h5>Secondary Research (Desk Research):</h5>
+* We analysed academic articles to gain a more comprehensive perspective on how the current market attempts to tackle the issue of smartphone and social media addiction
+* We analysed how different apps performed in the market,including; Headspace, Calm, Flora, and even Duo-lingo.
+* We found that most of the existing applications in the field of mental-health aim to continue developing their social and mobile platforms and don't currently tackle the problem of smartphone addiction holistically.
 
-<h2>Team Members and Roles</h2>
+<h5>Focus Groups:</h5>
+In a group of 5 potential users, the focus group sessions were used to brainstorm the initial concepts and analyse the proposed solution space. The first focus group assisted in identifying existing systems and their flaws (i.e.discovering that the app 'Calm' can be unsuccessful as it lacks engaging qualities and is easily ignored by users). These sessions shaped the solution space and directed the team's initial ideation.
+
+<h5>Observation Probe:</h5>
+A study was conducted with 10 potential users, where we recorded the users screen time for a week, analysing their smartphone usage over this time. This research identified problematic behaviours within our users and location-based usage. For example, there were two users who live in Sydney (which had been in an extended lockdown) had a 12hr+ daily screen-time. The observational probe identified that the average screen time correlates more with the number of notifications than the amount of times the user picks up their phone. The probe also identified that usage was the highest on Thursday followed by Sunday. 
+
+"Observation Probe Data ":https://docs.google.com/spreadsheets/d/1fgqV4YgC7GmSHzUWrxGeE-iL8B55u9Lr/edit?usp=sharing&ouid=107974738522683615129&rtpof=true&sd=true
+
+There were some limitations that were identified during this evaluation. The technology used by the participants varied, meaning that some phones did not have all the feature required to gather the data that we were trying to collect. Another limitation was the time we had to conduct the observation. Due to this limitation we were only able to collect 1 week worth of data. As phone usage can vary massively week to week we had to take that into consideration when analysing the data.
+
+<h5>Interviews:</h5> 
+Interviews were conducted with a number of participants with an intention to obtain data on the relationship between the participants and their phones. Questions were asked about what social applications participants used the most. Also asked how they would cope with not having their smartphones around with them all the time. The interview helped back up the research done beforehand by providing us with first hand data on how mobile phone usage affects individuals.
+
+Questions for the Interview
+https://docs.google.com/document/d/1TY_fkIIVPAaVVawdn4tChGWICi62-py8P0EyYzDa-5Y/edit?usp=sharing 
+
+Participants Responses
+https://docs.google.com/document/d/1smb6DDca4oxoz0-2imVxqTV0YhAH6kkXnrRKEh80-0Y/edit?usp=sharing 
+
+One of the major limitations around the interviews that were conducted was that the participants were all from Australia. People from around may have different ideals and problems based around smartphone usage and social applications, which we were not able to identify. 
+
+<h3>Prototypes/Evaluations:</h3>
+<h4>Medium Fidelity Prototype</h4>
+This image below showcases our Medium Fidelity Prototype which was made using adobe XD. This prototype was made after we had done a significant amount of research and observations as well as the feedback provided from the interviews conducted.    
+Prototype Evaluation
+Design walkthrough is effective in finding the flaws of the prototype and assisted in the iteration process.Participants are asked to complete 3 tasks without any assistance: check the leaderboard for the office comp, read an article about smartphone addiction, and check their screen time. The users were then asked follow up questions including:
+* How was your experience/interactions with the prototype?
+* Did you struggle to complete a particular task?
+
+Our findings from this research showed that some of the text and icons were confusing so they were changed in the next iteration of the solution. Furthermore, a participant suggested the implementation of a reward system, which inspired the ’missions' aspect of our solution space and informed the functionality of the leaderboard. The user also  suggested a reward system similar to a mobile game to entice long term use of the application. Another aspect found from the study was that some participants felt uncomfortable with having their screen time displayed on a leaderboard. They felt that some people ‘might be swayed away from the fact that their screen time is visible for everyone to see’.
+
+<h4>Interaction Scenario High Fidelity Prototype</h4>
+Moving on to the next stage of prototyping we realised that we did not have the time to code up a prototype on react and then also evaluate and improve it. Therefore we decided to create an additional prototype on figma which we could make and evaluate in the time remaining. 
+Within this new prototype we added the addition of leaderboards showcasing points instead of hours as it was found from the previous evaluation that some participants were uncomfortable with having their screen time displayed on the leaderboard. Within this prototype we also altered the work mode to be used to help differentiate between work and leisure when using social media. Originally, the system evaluates all social media usage as leisure. However if you decide to use the work mode, you will be able to see a log of all your social media usage whereby you can separate them based on why they were used. As this can be quite powerful, as users could always use work mode to convert all their usage into work related aspects, the amount of points gathered during its usage was at a reduced rate. 
+
+
+From this prototype we did a quick evaluation process where we sat down with participants and went through the scenario and asked them if they would use this application and if not then why so. From this simple question we found that people were confused about the work mode so therefore we added an information tab to help users understand how to use that function. 
+
+
+Participants also felt that if you are far down at the bottom of the leaderboard you will be very demotivated and it would be difficult to catch up. To solve this issue we added a boosting feature whereby the user chooses one of the people at the bottom of the leaderboard to share a boost with them for 3 hours which doubles the amount of points they earn and thus works as a way to motivate each other. 
+
+
+Also from an evaluation, a concern was raised about how users might become addicted to the system itself and be constantly checking up on the amount of points earned. In order to combat that, we made it so that the points/ leaderboard do not update till the end of the day. This means the user would have no reason to check constantly thus eliminating the potential of self addiction. 
+With all these ideas we were able to update the figma prototype to what was showcased alongside the react prototype. 
+
+<h4>Functional High Fidelity Prototype React</h4>
+This iteration of our Prototype was made using JavaScript and react native and using firebase to store the user data. In this prototype we wanted to show a functional proof of concept prototype to demonstrate the main concept from our previous prototypes. So this prototype has included the mission feature which means the user can set a timer for an amount of time that they don’t want to use their phone, when the timer is complete they then get  points based on the amount of time the timer went for. This also has the social awareness aspect by having the links to the website to be informed about social media addiction and mental health. These were the most important social and mobile aspects of our design that we wanted to implement within this functional prototype to show off our idea more effectively.   
+Some of the limitations that we encountered when creating this prototype was that it was not possible to make all of the features as we wanted as we didn't have enough time and the programming knowledge in our team wasn’t high enough to create our fully fledged out idea that is seen in our interaction scenario prototype. The reason we kept the previous prototype is that it shows the ideal interaction that we would want to have in this application. So the functional prototype can be seen in the context of our full idea.
+
+<h3>Stand Ups</h3>
+<h4>Stand Up Week 8:</h4>
+During the week 8 stand up we mainly focused on talking about our problem space of social media addiction and what issues that we have recognised need to be addressed with our possible solutions. We also talked about the current progress of our observational probe which we extended the length of to get a more balanced data set. We mentioned some possible solutions we could explore based on the gamification of elements in the solutions. Finally we then briefly went over our futures plans on the timelines of  what work needs to be completed.
+
+<h5>Feedback:</h5>
+The main feedback and questions that arose during the stand up was how could the designers know what kind of screen time is considered ‘good’ and what is considered ‘bad’. 
+'PowerPoint Week 8 Stand Up': 
+
+<h4>Stand Up Week 10:</h4>
+'PowerPoint Week 10 Stand Up':
+
+During the Week 10 stand up we briefly talked about the result and finding we got from our observational probe and the interviews with the participants of the probe. What we found was that social media and entertainments such as Instagram, Facebook and YouTube and Netflix were consistently seen as the apps with the amount of screen time from our participants. After this we began to talk about the prototype that we made in Adobe XD which would allow users to compete against each other in order to reduce their screen time. Then we talked about the evaluations we did for this prototype which raised some interesting concerns about the design such as getting addicted to this app which would counteract the purpose of creating this app and introducing a rewards system. We then talked about the plan moving forward when creating the high fidelity prototype. 
+
+<h5>Feedback:</h5>
+Some of the questions and feedback that we received from this stand up was how you differentiate which applications are productive and which aren’t. Also if looking at the screen time timer would contribute when using our app and if the timer voids when using the app. Also discussed on the potential of users becoming addicted to the system itself by constantly checking the leaderboards to see their progress. 
+
+
+<h2>Team Members</h2>
